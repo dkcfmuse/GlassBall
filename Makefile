@@ -8,6 +8,6 @@ include $(THEOS)/makefiles/common.mk
 TWEAK_NAME = GlassBall
 GlassBall_FILES = Tweak.x
 GlassBall_CFLAGS = -fobjc-arc
-GlassBall_FRAMEWORKS = UIKit QuartzCore
+GlassBall_FRAMEWORKS = UIKit QuartzCore MobileCoreServices
 
 include $(THEOS_MAKE_PATH)/tweak.mk
