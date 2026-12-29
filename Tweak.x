@@ -639,11 +639,6 @@ static UIWindowScene *GBForegroundScene(void) {
         if (!fallback && ws.activationState != UISceneActivationStateUnattached)
             fallback = ws;
     }
-    if (!fallback) {
-        for (UIWindow *window in app.windows) {
-            if (window.windowScene) return window.windowScene;
-        }
-    }
     return fallback;
 }
 
