@@ -13,7 +13,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Install dependencies
-        run: brew install make ldid dpkg
+        run: HOMEBREW_NO_AUTO_UPDATE=1 brew install make ldid dpkg
 
       - name: Setup Theos
         uses: Randomblock1/theos-action@v1
