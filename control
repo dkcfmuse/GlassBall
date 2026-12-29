@@ -1,0 +1,9 @@
+Package: com.glassball.tweak
+Name: GlassBall
+Version: 0.3.1
+Architecture: iphoneos-arm64
+Description: Floating liquid glass ball with physics and app launcher (iOS 15-17.3.1 rootless)
+Maintainer: GlassBall
+Author: GlassBall
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
